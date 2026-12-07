@@ -1,0 +1,10 @@
+# Carpetas generadas por el compilador
+build/
+.gradle/
+local.properties
+# iOS
+*.xcuserstate
+DerivedData/
+# Comun
+.DS_Store
+# Nota: los paquetes de la carpeta releases/ SI se suben (son la evidencia del empaquetado)
